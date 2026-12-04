@@ -234,7 +234,7 @@ $$ T \begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix} =
 \begin{pmatrix}1 \\ -1 \\ 0 \end{pmatrix} = 
 \begin{pmatrix} 1 \\ -2 \\ - 4 \end{pmatrix} \quad \checkmark $$
 ```
-
+<!--
 ```{admonition} Solution to Exercise 6.5
 :class: seealso
 
@@ -427,3 +427,4 @@ Apply composite transformation matrix
 ````
 
 ````
+-->
