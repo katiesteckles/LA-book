@@ -6,7 +6,7 @@
    version="1.1"
    id="svg34"
    sodipodi:docname="6_rotation-w.svg"
-   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -21,13 +21,13 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="2.9962748"
-     inkscape:cx="-47.225308"
-     inkscape:cy="90.27877"
-     inkscape:window-width="2560"
-     inkscape:window-height="1382"
+     inkscape:zoom="6.9796897"
+     inkscape:cx="72.639332"
+     inkscape:cy="145.56521"
+     inkscape:window-width="1512"
+     inkscape:window-height="839"
      inkscape:window-x="0"
-     inkscape:window-y="30"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg34" />
   <defs
@@ -322,11 +322,12 @@
      fill="rgb(0%, 0%, 100%)"
      fill-opacity="1"
      id="g24"
-     style="fill:#9999ff;fill-opacity:1">
+     style="fill:#9999ff;fill-opacity:1"
+     transform="translate(2)">
     <use
        xlink:href="#glyph-1-2"
-       x="77.897"
-       y="140.874"
+       x="77.897003"
+       y="140.87399"
        id="use24"
        style="fill:#9999ff;fill-opacity:1" />
   </g>
@@ -334,10 +335,11 @@
      fill="rgb(0%, 0%, 100%)"
      fill-opacity="1"
      id="g25"
-     style="fill:#9999ff;fill-opacity:1">
+     style="fill:#9999ff;fill-opacity:1"
+     transform="translate(2)">
     <use
        xlink:href="#glyph-3-0"
-       x="83.148"
+       x="83.148003"
        y="142.368"
        id="use25"
        style="fill:#9999ff;fill-opacity:1" />
@@ -502,4 +504,30 @@
      transform="matrix(1, 0, 0, -1, 8.775, 129.584)"
      id="path34"
      style="stroke:#ff9999;stroke-opacity:1" />
+  <g
+     fill="rgb(0%, 0%, 100%)"
+     fill-opacity="1"
+     id="g1"
+     style="fill:#9999ff;fill-opacity:1"
+     transform="translate(-2)">
+    <use
+       xlink:href="#glyph-2-0"
+       x="65.997002"
+       y="140.87399"
+       id="use1"
+       style="fill:#9999ff;fill-opacity:1" />
+  </g>
+  <g
+     fill="rgb(0%, 0%, 100%)"
+     fill-opacity="1"
+     id="g2"
+     style="fill:#9999ff;fill-opacity:1"
+     transform="translate(2)">
+    <use
+       xlink:href="#glyph-2-0"
+       x="75.129997"
+       y="140.87399"
+       id="use2"
+       style="fill:#9999ff;fill-opacity:1" />
+  </g>
 </svg>
