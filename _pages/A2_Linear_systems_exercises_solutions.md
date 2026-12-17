@@ -967,7 +967,7 @@ $$ \begin{align*}
 So the solution is $x_{1} = 4$, $x_{2} = -2$, $x_{3} = 1$ and $x_{4} = -3$.
 ```
 
-```{admonition} Solution to Exercise 2.x6
+```{admonition} Solution to Exercise 2.6
 :class: seealso
 
 {prf:ref}`Exercise 2.6<systems-ex-gj-inverse>`
@@ -1112,7 +1112,7 @@ $$ \begin{align*}
          0 & -1 & 5 & -1 & 1 & 0 \\ 
          0 & 1 & 5 & - \frac{3}{4} & 0 & 1 \\ 
     \end{array} \right)  \\ \\
-    -1 R_{2}\\ \phantom{x}  \longrightarrow 
+    -1 R_{2}  \longrightarrow 
     & \left( \begin{array}{ccc|ccc} 
          1 & 0 & -1 & \frac{1}{4} & 0 & 0 \\ 
          0 & 1 & -5 & 1 & -1 & 0 \\ 
