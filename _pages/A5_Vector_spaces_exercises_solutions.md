@@ -61,24 +61,33 @@ therefore $W$ is a subspace. Note that $W \subseteq U$ so since we showed $U$ is
 {prf:ref}`Exercise 5.3<vector-spaces-ex-M2-subspaces>`
 
 
-(a) &emsp; $A$ is non-empty since $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$. Let $U = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$ then 
+(a) &emsp; $A$ is non-empty since $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$. Let $U = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$ and $V = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$, and let $\alpha=2$; then 
 
-$$ 2U = \begin{pmatrix} 2 & 0 \\ 0 & 0 \end{pmatrix} \notin A, $$
+$$ U + 2V =\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} + 2\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 3 & 0 \\ 0 & 0 \end{pmatrix} \notin A, $$
 
-so $A$ is not a subspace.
+so $A$ is not a subspace of $M_{2\times 2}(\mathbb{R})$.
 
-(b) &emsp; $B$ is non-empty since $0_{2\times 2} \in B$. Let $U = \begin{pmatrix} u_{11} & 0 \\ u_{11} & u_{11} \end{pmatrix}, V = \begin{pmatrix} v_{11} & 0 \\ v_{11} & v_{11} \end{pmatrix} \in B$ and $\alpha \in \mathbb{R}$ then
+(b) &emsp; $B$ is non-empty since $0_{2\times 2} \in B$. Let $U = \begin{pmatrix} u_{11} & u_{12} \\ u_{11} & u_{11} \end{pmatrix}, V = \begin{pmatrix} v_{11} & v_{12} \\ v_{11} & v_{11} \end{pmatrix} \in B$ and $\alpha \in \mathbb{R}$ then
 
 $$ \begin{align*}
     U + \alpha V = 
-    \begin{pmatrix} u_{11} & 0 \\ u_{11} & u_{11} \end{pmatrix} + \alpha
-    \begin{pmatrix} v_{11} & 0 \\ v_{11} & v_{11}\end{pmatrix}
-    = \begin{pmatrix} u_{11} + \alpha v_{11} & 0 \\ u_{11} + \alpha v_{11} & u_{11} + \alpha v_{11} \end{pmatrix} \in B,
+    \begin{pmatrix} u_{11} & u_{12} \\ u_{11} & u_{11} \end{pmatrix} + \alpha
+    \begin{pmatrix} v_{11} & v_{12} \\ v_{11} & v_{11}\end{pmatrix}
+    = \begin{pmatrix} u_{11} + \alpha v_{11} & u_{12} + \alpha v_{12} \\ u_{11} + \alpha v_{11} & u_{11} + \alpha v_{11} \end{pmatrix} \in B,
 \end{align*} $$
 
-so $B$ is a subspace.
+so $B$ is a subspace of $M_{2\times 2}(\mathbb{R})$.
 
-(c) &emsp; $C$ is not a subspace since $U = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in C$ but $2U = \begin{pmatrix} 2 & 0 \\ 0 & 0 \end{pmatrix} \notin C$.
+(c) &emsp; $C$ is non-empty since $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in C$. Let $U = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$ and $V = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} \in A$, and let $\alpha=2$; then 
+
+$$ U + 2V =\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} + 2\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 3 & 0 \\ 0 & 0 \end{pmatrix} \notin C, $$
+
+since $(U+2V)^2$ is given by
+
+$$  \begin{pmatrix} 3 & 0 \\ 0 & 0 \end{pmatrix}  \begin{pmatrix} 3 & 0 \\ 0 & 0 \end{pmatrix} =  \begin{pmatrix} 9 & 0 \\ 0 & 0 \end{pmatrix} \neq \begin{pmatrix} 3 & 0 \\ 0 & 0 \end{pmatrix} $$
+
+Hence $C$ is not a subspace of $M_{2\times 2}(\mathbb{R})$.
+
 ```
 
 
@@ -87,44 +96,47 @@ so $B$ is a subspace.
 
 {prf:ref}`Exercise 5.4<vector-spaces-R3-basis>`
 
+First: check the set spans $\mathbb{R}^3$.
 
-We need to show that the vectors in the set are {prf:ref}`linearly independent<linear-dependence-definition>`.
+$$  \det \begin{pmatrix} 1 & 0 & -1 \\ 2 & 5 & 1 \\ 0 & 7 & 3 \end{pmatrix} &=
+    8 - 14 = -6 \neq 0$$
+    
+So the system can be solved and the set is a spanning set for $\mathbb{R}^3$.
+
+Then we need to show that the vectors in the set are {prf:ref}`linearly independent<linear-dependence-definition>`.
 
 $$ \begin{align*}
     & \left( \begin{array}{ccc|c}
         1 & 0 & -1 & 0 \\
         2 & 5 & 1 & 0 \\
         0 & 7 & 3 & 0
-    \end{array} \right)
-    \begin{matrix} \\ R_2 - 2R_1 \\ \phantom{x} \end{matrix} &
-    \longrightarrow &
+    \end{array} \right) \\ \\
+    R_2 - 2R_1 \longrightarrow &
     \left( \begin{array}{ccc|c}
         1 & 0 & -1 & 0 \\
         0 & 5 & 3 & 0 \\
         0 & 7 & 3 & 0
-    \end{array} \right)
-    \begin{matrix} \\ \frac{1}{5}R_2 \\ \phantom{x} \end{matrix} \\ \\
-    \longrightarrow &
+    \end{array} \right) \\ \\
+    \frac{1}{5}R_2  \longrightarrow &
     \left( \begin{array}{ccc|c}
         1 & 0 & -1 & 0 \\
         0 & 1 & 3/5 & 0 \\
         0 & 7 & 3 & 0
     \end{array} \right)
-    \begin{matrix} \\ \\ R_3 - 7R_2 \end{matrix} &
-    \longrightarrow &
+ \\ \\ 
+    R_3 - 7R_2 \longrightarrow &
     \left( \begin{array}{ccc|c}
         1 & 0 & -1 & 0 \\
         0 & 1 & 3/5 & 0 \\
         0 & 0 & -6/5 & 0
-    \end{array} \right)
-    \begin{matrix} \\ \\ -\frac{5}{6}R_3 \end{matrix}  \\ \\
-    \longrightarrow &
+    \end{array} \right) \\ \\
+     -\frac{5}{6}R_3 \longrightarrow &
     \left( \begin{array}{ccc|c}
         1 & 0 & -1 & 0 \\
         0 & 1 & 3/5 & 0 \\
         0 & 0 & 1 & 0
-    \end{array} \right)
-    \begin{matrix} R_1 + R_3 \\ R_2 - \frac{3}{5}R_3 \\ \phantom{x} \end{matrix} &
+    \end{array} \right) \\ \\
+    \begin{matrix} R_1 + R_3 \\ R_2 - \frac{3}{5}R_3 \end{matrix} 
     \longrightarrow &
     \left( \begin{array}{ccc|c}
         1 & 0 & 0 & 0 \\
@@ -133,12 +145,11 @@ $$ \begin{align*}
     \end{array} \right) 
 \end{align*} $$
 
-So this set of vectors is a basis for $\mathbb{R}^3$, calculating the inverse of the coefficient matrix
+So this set of vectors is a basis for $\mathbb{R}^3$.
+
+To express a vector in this basis, we need to calculate the inverse of the coefficient matrix:
 
 $$ \begin{align*}
-    \det 
-    \begin{pmatrix} 1 & 0 & -1 \\ 2 & 5 & 1 \\ 0 & 7 & 3 \end{pmatrix} &=
-    8 - 14 = -6, \\
     \operatorname{adj}
     \begin{pmatrix} 1 & 0 & -1 \\ 2 & 5 & 1 \\ 0 & 7 & 3 \end{pmatrix} &=
     \begin{pmatrix} 8 & -6 & 14 \\ -7 & 3 & -7 \\ 5 & -3 & 5 \end{pmatrix} =
@@ -148,7 +159,7 @@ $$ \begin{align*}
     \frac{1}{6} \begin{pmatrix} -8 & 7 & -5 \\ 6 & -3 & 3 \\ -14 & 7 & -5 \end{pmatrix}.
 \end{align*} $$
 
-Let $U = \{(1, 2, 0), (0, 5, 7), (-1, 1, 3)\}$ then
+Then multiplying vectors on the left by this inverse matrix will give their representation in the new basis - let us denote by $U$ the basis $\{(1, 2, 0), (0, 5, 7), (-1, 1, 3)\}$. Then
 
 $$ \begin{align*}
     \left[ \begin{pmatrix} 0 \\ 13 \\ 17 \end{pmatrix} \right]_U &= 
@@ -160,6 +171,9 @@ $$ \begin{align*}
     \begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix} =
     \begin{pmatrix} 0 \\ 1 \\ -2  \end{pmatrix}.
 \end{align*} $$
+
+We can check this is correct by calculating these linear combinations and verifying they give the correct vector.
+
 ```
 
 
